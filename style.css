@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+
+}
+
+body{
+    font-family: 'cairo' , sans-serif ;
+    color: #1360db;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+.app-box{
+    background-color: white;
+    border-radius: 16px;
+    padding: 2rem;
+    width: 600px;
+    text-align: center;
+    box-shadow: 0 2px 20px rgba(0, 0, 0.1, 1);
+}
+
+h1{
+    font-size: 40px;
+    color: #0b377e;
+    margin-bottom: 8px;
+}
+
+
+.subtitle {
+    color: #696666;
+    font-size: 19px;
+    margin-bottom: 1.5rem;
+}
+
+.upload-btn{
+    display: inline-block;
+    padding: 10px 24px ;
+    background-color: #5c6bc0;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-bottom: 1.5rem;
+    transition: background 0.3s ;
+
+}
+
+
+.upload-btn:hover {
+    background: #3949ab;
+}
+
+#upload{
+    display: none;
+}
+
+
+#preview {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 1.5px;
+    display: none;
+}
+
+.results {
+    text-align: right;
+   
+
+}
+
+.results-item{
+    background-color:#f5f5f5 ;
+    border-radius: 8px;
+    padding: 10px 12px ;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.result-item .label{
+    font-size: 30x;
+    color: #333;
+}
+
+.result-item .prob {
+    font-size: 20px ;
+    font-weight: 700;
+    color: #5c6bc0;
+
+}
+
+.loading {
+    color: #888;
+    font-size: 20px;
+    margin-top: 1rem;
+}
